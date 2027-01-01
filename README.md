@@ -26,4 +26,5 @@ jupyter notebook
 
 [gnn-from-scratch](https://github.com/mihirrchaubey/gnn-from-scratch) has the derivations
 and code for GCN, GraphSAGE, GAT and message passing.
-[when-do-gnn-help](https://github.com/mihirrchaubey/when-do-gnns-help)
+
+[when-do-gnn-help](https://github.com/mihirrchaubey/when-do-gnns-help)  Experiments comparing these models with an MLP on homophilous and heterophilous graphs are in
